@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YASSER AYMAN</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--navy:#172A3A;--gold:#C7AD7B;--gold2:#B8975E;--sage:#A9B8A6;--gray:#697783;
+--bg:#F6F2EB;--card:#FBF9F5;--surface:#EEE9DF;--text:#172A3A;--muted:#5d6b76;--line:#e1dacb;--nav:#172A3A;--navt:#F3EFE5}
+[data-theme=dark]{--bg:#0F1D29;--card:#15283a;--surface:#15283a;--text:#F3EFE5;--muted:#a3adb5;--line:#2a3f52;--nav:#0A141D}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:90px;overflow-x:hidden}
+body{background:var(--bg);color:var(--text);font-family:'Cairo',sans-serif;line-height:1.8;overflow-x:hidden;transition:background .3s;padding-top:72px}
+[lang=en] body{font-family:'Poppins',sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+h2{font-size:2rem;line-height:1.3}
+.bar{display:block;width:42px;height:2px;background:var(--gold);margin:8px 0 22px}
+.c{text-align:center}.c .bar{margin-inline:auto}
+section{margin-top:56px}
+/* NAV (ثابت + يتغير مع السكرول) */
+header{position:fixed;top:0;left:0;right:0;z-index:100;padding-top:12px;transition:padding .4s ease}
+nav{position:relative;background:var(--nav);color:var(--navt);border-radius:12px;height:60px;display:flex;align-items:center;padding:0 28px;gap:34px;box-shadow:0 8px 24px #172A3A33;transition:background .4s ease,box-shadow .4s ease,height .4s ease,backdrop-filter .4s ease,-webkit-backdrop-filter .4s ease}
+header.scrolled{padding-top:6px}
+header.scrolled nav{height:54px;background:color-mix(in srgb,var(--nav) 82%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 10px 30px #00000040}
+.logo{display:flex;align-items:center}
+.logo img{height:38px;width:auto;display:block;transition:height .4s ease}
+header.scrolled .logo img{height:34px}
+.logo b{font:600 1.9rem 'Playfair Display',serif;color:var(--gold)}
+.links{display:flex;gap:4px;list-style:none;position:relative}
+.links a{display:block;font-size:.92rem;padding:8px 16px;position:relative;z-index:1;transition:color .3s}
+.links a.on,.links a:hover{color:var(--gold)}
+.ind{position:absolute;left:0;top:50%;height:38px;margin-top:-19px;width:0;border-radius:10px;background:#C7AD7B1f;box-shadow:inset 0 -2px 0 var(--gold);pointer-events:none;opacity:0;transition:transform .55s cubic-bezier(.65,0,.35,1),width .55s cubic-bezier(.65,0,.35,1),opacity .3s}
+.tools{display:flex;gap:12px;margin-inline-start:auto}
+.tools button{width:38px;height:38px;border-radius:8px;background:none;color:var(--navt);border:1px solid transparent;cursor:pointer;font-size:1rem}
+#menu{border-color:#C7AD7B99}
+.tools button:hover{color:var(--gold)}
+#drop{display:none;position:absolute;top:calc(100% + 8px);inset-inline-end:0;background:var(--nav);border-radius:12px;padding:12px;min-width:200px;max-width:calc(100vw - 48px);flex-direction:column;gap:4px;box-shadow:0 12px 30px #0005;z-index:30}
+#drop.open{display:flex;transform-origin:top;animation:dropIn .3s cubic-bezier(.2,.8,.2,1)}
+#drop a,#drop button{width:100%;text-align:start;padding:9px 12px;height:auto;font:inherit;font-size:.92rem;border:0;border-radius:8px;color:var(--navt);background:none;cursor:pointer;display:flex;align-items:center;gap:12px;transition:background .25s,color .25s}
+#drop a i,#drop button i{width:20px;text-align:center;color:var(--gold);font-size:.95rem}
+#drop a:hover,#drop button:hover{background:#ffffff14;color:var(--gold)}
+#drop a.on{background:#C7AD7B22;color:var(--gold)}
+#drop.open a,#drop.open button{animation:itemIn .4s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--d,0)*45ms)}
+#drop .m{display:none}
+@keyframes dropIn{from{opacity:0;transform:translateY(-10px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes itemIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+/* HERO */
+.hero{position:relative;margin-top:34px;border:1px solid #172A3A55;border-radius:16px;min-height:470px;display:flex;align-items:center;padding:36px 5.5%}
+[data-theme=dark] .hero{border-color:#C7AD7B66}
+.dots{position:absolute;top:14px;inset-inline-end:24px;width:30px;height:30px;background:radial-gradient(circle,var(--gold) 1.4px,transparent 1.6px) 0 0/8px 8px;opacity:.7}
+.htxt{position:relative;z-index:3;text-align:start;max-width:48%}
+.hi{font:500 .95rem 'Poppins';letter-spacing:.28em;color:var(--text)}
+.name{font:600 clamp(3.4rem,7.4vw,5.9rem)/.98 'Playfair Display',serif;color:var(--text);margin:14px 0 12px}
+.name em{display:block;font-style:normal;color:var(--gold2)}
+.role{font-size:1.4rem;font-weight:700}
+.sub{color:var(--muted);margin:6px 0 20px;font-size:.98rem;max-width:380px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:9px 24px;border-radius:8px;font-weight:600;font-size:.9rem;border:1px solid var(--gold);display:inline-flex;gap:8px;align-items:center;cursor:pointer;font-family:inherit;transition:.25s;background:none;color:var(--text);white-space:nowrap}
+.btn.p{background:var(--navy);border-color:var(--navy);color:#F3EFE5}
+[data-theme=dark] .btn.p{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.btn:hover{transform:translateY(-2px)}
+.soc{display:flex;gap:26px;margin-top:28px;font-size:1.55rem}
+.soc a:hover{color:var(--gold2)}
+.pv{position:absolute;inset:0;pointer-events:none}
+/* الصورة: من غير مربع ولا دايرة، متسنترة ومرفوعة شوية */
+#me{position:absolute;z-index:4;bottom:56px;inset-inline-end:-1%;width:56%;max-width:none;height:auto;filter:drop-shadow(0 14px 18px #0005)}
+#me.flat{inset-inline-end:8.4%;width:38.5%;height:calc(100% - 40px);bottom:0;object-fit:cover;object-position:top;border-radius:12px 12px 0 0;filter:none}
+.ph{position:absolute;z-index:4;inset-inline-end:8.4%;width:38.5%;top:40px;bottom:0;display:none;align-items:center;justify-content:center;text-align:center;color:var(--gold);font-size:.85rem;padding:20px}
+.sig{position:absolute;z-index:5;bottom:8px;inset-inline-end:2%;width:50%;text-align:center;font:2.2rem/1.2 'Great Vibes',cursive;color:var(--gold)}
+/* TECH ICONS فوق الصورة (في المساحة الفاضية) */
+.tech{position:absolute;inset:0;z-index:6;pointer-events:none}
+.ti{--s:54px;position:absolute;left:var(--x);top:var(--dy);width:var(--s);height:var(--s);margin:calc(var(--s)/-2) 0 0 calc(var(--s)/-2);display:flex;align-items:center;justify-content:center;font-size:2.6rem}
+.jsb{display:flex;align-items:flex-end;justify-content:flex-end;width:2.4rem;height:2.4rem;background:#F7DF1E;color:#222;font:700 1.05rem 'Poppins';padding:2px 4px;line-height:1;border-radius:4px}
+@media(min-width:761px){
+ html[dir=ltr] .ti{left:calc(100% - var(--x))}
+ #me:not(.flat){inset-inline-end:27%;width:auto;max-width:60%;height:calc(100% - 162px);bottom:52px}
+ html[dir=rtl] #me:not(.flat){transform:translateX(-50%)}
+ html[dir=ltr] #me:not(.flat){transform:translateX(50%)}
+}
+@media(max-width:760px){
+ .ti{--s:46px;font-size:2.2rem;left:var(--mx)}
+ .jsb{width:2.1rem;height:2.1rem;font-size:.95rem}
+}
+/* ABOUT */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:36px}
+.aimg{position:relative}
+.aimg:before{content:"";position:absolute;inset-block:30px -14px;inset-inline-end:-22px;width:70%;border:1.4px solid var(--gold);border-end-end-radius:120px;opacity:.7}
+.aimg .fr{position:relative;height:240px;border-radius:14px;border-start-end-radius:70px;overflow:hidden;background:linear-gradient(135deg,#2a4660,#0f1d29);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:4rem}
+.aimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.aimg .dots{top:20px;inset-inline-end:-10px}
+.about p{color:var(--muted);max-width:330px;margin-bottom:20px;font-size:.92rem}
+.about .tx{justify-self:start}
+/* SKILLS */
+.skills{display:grid;grid-template-columns:repeat(6,1fr);gap:22px;margin-top:6px}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:10px;text-align:center;padding:22px 10px 16px;font:500 .9rem 'Poppins',sans-serif}
+.sk i,.sk svg{display:block;margin:0 auto 10px;font-size:2.3rem;height:2.4rem}
+.js{display:flex;align-items:flex-end;justify-content:flex-end;width:2.2rem;height:2.2rem;margin:0 auto 10px;background:#F7DF1E;color:#222;font:700 .9rem 'Poppins';padding:2px 4px;line-height:1}
+.lv{height:3px;margin:14px 10px 0;border-radius:3px;background:linear-gradient(90deg,var(--gold) var(--p),#cfc8b8 var(--p))}
+html[dir=rtl] .lv{background:linear-gradient(270deg,var(--gold) var(--p),#cfc8b8 var(--p))}
+/* PROJECTS */
+.pj{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.pc{position:relative;height:210px;border-radius:10px;overflow:hidden;background:linear-gradient(135deg,#27465f,#0d1823);color:#fff;display:flex;align-items:flex-end;box-shadow:0 10px 24px #172A3A33;cursor:pointer;transition:transform .25s}
+.pc:hover{transform:translateY(-4px)}
+.pc .bg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:3.4rem;color:#C7AD7B55;padding-bottom:50px}
+.pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pc:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,#0b1620f2 82%)}
+.pc .b{position:relative;z-index:2;padding:14px 18px;width:100%;text-align:start}
+.pc h3{font:500 1.2rem 'Poppins',sans-serif}
+.pc p{font-size:.78rem;opacity:.8;line-height:1.5}
+.pc .go{display:inline-block;margin-top:6px;color:var(--gold);font-size:.8rem;font-weight:600}
+.more{margin-top:8px}
+.more .btn{padding:4px 34px;font-size:.78rem;color:var(--text);border-color:var(--text)}
+.pc.x{display:none}.show .pc.x{display:flex}
+/* PROJECT DETAIL */
+.pd{margin-top:34px}
+.back{display:inline-flex;gap:8px;align-items:center;color:var(--gold2);font-weight:600;margin-bottom:18px;padding:6px 16px;border:1px solid var(--gold);border-radius:20px;font-size:.88rem;transition:.25s}
+.back:hover{background:var(--gold);color:var(--navy)}
+.pd .cover{position:relative;container-type:size;height:clamp(220px,44vw,440px);border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#27465f,#0d1823);display:flex;align-items:center;justify-content:center;font-size:5rem;color:#C7AD7B88;border:1px solid #C7AD7B55;box-shadow:0 18px 40px #172A3A44;padding-top:28px}
+.pd .cover:before{content:"";position:absolute;inset:0 0 auto 0;height:28px;z-index:3;border-bottom:1px solid #ffffff14;background:radial-gradient(circle at 16px 50%,#ff5f57 4px,transparent 4.5px),radial-gradient(circle at 32px 50%,#febc2e 4px,transparent 4.5px),radial-gradient(circle at 48px 50%,#28c840 4px,transparent 4.5px),#0b1620}
+.pd .cover>i{animation:icoUp 3.2s ease-in-out infinite alternate}
+@keyframes icoUp{from{transform:translateY(14px);opacity:.6}to{transform:translateY(-14px);opacity:1}}
+@keyframes shotUp{0%,8%{transform:translateY(0)}92%,100%{transform:translateY(min(0px,calc(100cqh - 28px - 100%)))}}
+.pd .cover img{position:absolute;top:28px;left:0;width:100%;height:auto;min-height:calc(100% - 28px);object-fit:cover;object-position:top;z-index:2;animation:shotUp 14s ease-in-out infinite alternate}
+.pd .cols{display:grid;grid-template-columns:1.5fr 1fr;gap:24px;margin-top:26px;align-items:start}
+.pd .cols>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+.pd>*{animation:pdIn .6s cubic-bezier(.2,.8,.2,1) both}
+.pd>:nth-child(2){animation-delay:.05s}.pd>:nth-child(3){animation-delay:.1s}.pd>:nth-child(4){animation-delay:.18s}.pd>:nth-child(5){animation-delay:.26s}
+@keyframes pdIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.pd h2{font-size:2.2rem}
+.pd .d{color:var(--muted);font-size:1rem;line-height:2;margin-bottom:22px}
+.pd h3{font-size:1.15rem;margin-bottom:12px;color:var(--text)}
+.pd ul{list-style:none;display:grid;gap:8px}
+.pd li{display:flex;gap:10px;align-items:flex-start;font-size:.95rem}
+.pd li i{color:var(--gold2);margin-top:6px;font-size:.8rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--gold);background:color-mix(in srgb,var(--gold) 12%,transparent);border-radius:20px;padding:3px 14px;font:500 .8rem 'Poppins',sans-serif}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+/* JOURNEY */
+.jr{background:var(--navy);color:#F3EFE5;border-radius:14px;padding:34px 4%;display:grid;grid-template-columns:.9fr 2.1fr;gap:30px;align-items:center}
+[data-theme=dark] .jr{background:#0A141D;border:1px solid #C7AD7B44}
+.jr h2{font-size:1.8rem}
+.jr p{font-size:.85rem;opacity:.85;margin-bottom:24px;max-width:240px}
+.jr .btn{color:#F3EFE5;border-color:var(--gold);padding:7px 26px}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative}
+.tl:before{content:"";position:absolute;top:26px;inset-inline:12%;border-top:1px dashed #C7AD7B88}
+.st{text-align:center;position:relative}
+.dot{width:52px;height:52px;border-radius:50%;background:#172A3A;border:1px solid var(--gold);color:var(--gold);display:flex;align-items:center;justify-content:center;margin:0 auto 10px;font-size:1.15rem;position:relative}
+[data-theme=dark] .dot{background:#0A141D}
+.st b{display:block;font-size:.95rem}.st small{color:var(--gold);font:.78rem 'Poppins'}
+.st p{font-size:.74rem;opacity:.85;margin:4px auto 0;max-width:150px;line-height:1.6}
+/* FOOTER */
+footer{margin:44px 0 24px}
+.ft{background:var(--surface);border-radius:14px;padding:26px 4%;display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center}
+.ft>div{padding:0 22px;min-height:80px;display:flex;flex-direction:column;justify-content:center}
+.ft>div+div{border-inline-start:1px solid var(--line)}
+.ft h3{font-size:1.4rem;line-height:1.4}
+.ft .em{font:.82rem 'Poppins';margin:8px 0;display:inline-flex;gap:8px;direction:ltr;align-items:center}
+.ft .em i{color:var(--gold2)}
+.ft .s{display:flex;gap:16px;font-size:1.15rem;margin-top:4px}
+.ft .s a:hover{color:var(--gold2)}
+.ql{display:grid;grid-template-columns:repeat(3,auto);gap:6px 28px;font-size:.78rem;color:var(--muted);justify-content:center;margin-top:10px}
+.ql a:hover{color:var(--gold2)}
+.ft .lg b{font:500 2.6rem/1 'Playfair Display',serif;color:var(--gold2)}
+.ft .lg img{height:48px;width:auto;align-self:flex-start}
+.ft .lg small{font:.75rem 'Poppins';color:var(--muted);margin-top:4px}
+#top{position:fixed;bottom:18px;inset-inline-end:18px;width:42px;height:42px;border-radius:8px;border:0;background:var(--navy);color:#F3EFE5;cursor:pointer;z-index:20;opacity:0;pointer-events:none;transition:.3s}
+#top.on{opacity:1;pointer-events:auto}
+[data-theme=dark] #top{background:var(--gold);color:var(--navy)}
+/* TABLET */
+@media(max-width:1000px){
+.skills{grid-template-columns:repeat(3,1fr)}
+.pj{grid-template-columns:repeat(2,1fr)}
+.jr{grid-template-columns:1fr}.jr p{max-width:none}
+.ft{grid-template-columns:1fr 1fr}.ft>div:nth-child(3){grid-column:1/-1;border-inline-start:0;border-top:1px solid var(--line);margin-top:14px;padding-top:18px}
+.hero{min-height:440px}
+}
+/* MOBILE */
+@media(max-width:760px){
+nav{padding:0 16px;gap:10px}
+.links{display:none}
+#drop .m{display:flex}
+.hero{min-height:0;flex-direction:column;align-items:stretch;padding:34px 22px 0}
+.htxt{max-width:none}
+.name{font-size:3.6rem}
+.pv{position:relative;inset:auto;height:540px;margin:20px -22px 0;pointer-events:none}
+#me{inset-inline-start:-20%;inset-inline-end:auto;width:140%;max-width:none;height:auto;margin:0;bottom:70px}
+#me.flat{inset-inline-start:10%;inset-inline-end:auto;margin:0;width:80%;height:calc(100% - 50px);bottom:0}
+.ph{inset-inline-start:10%;inset-inline-end:auto;width:80%;top:50px}
+.sig{inset-inline:0;width:auto;font-size:1.9rem;bottom:14px}
+.about{grid-template-columns:1fr;gap:34px}
+.about p{max-width:none}
+.skills{grid-template-columns:repeat(2,1fr);gap:14px}
+.pj{grid-template-columns:1fr}
+.pd .cols{grid-template-columns:1fr;gap:18px}.pd .cols>div{padding:20px}.pd h2{font-size:1.8rem}
+.tl{grid-template-columns:1fr;gap:26px}.tl:before{display:none}
+.st{display:grid;grid-template-columns:52px 1fr;gap:0 14px;text-align:start;align-items:center}
+.st .dot{grid-row:span 3;margin:0}.st p{max-width:none;margin:0}
+.ft{grid-template-columns:1fr}
+.ft>div{padding:14px 0}.ft>div+div{border-inline-start:0;border-top:1px solid var(--line)}
+.ft>div:nth-child(3){margin-top:0}
+.ql{justify-content:start}
+h2{font-size:1.7rem}
+}
+/* انتقال الثيم */
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-old(root){z-index:1}
+::view-transition-new(root){z-index:2}
+html.vt *{transition:none!important}
+html.tx,html.tx *{transition:background-color .6s ease,color .6s ease,border-color .6s ease,fill .6s ease!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+ <!-- الشعار: ضع ملف logo.png بجانب هذا الملف -->
+ <a href="#home" class="logo"><img src="logo.png" alt="YA" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'YA.'}))"></a>
+ <ul class="links" id="links"></ul>
+ <div class="tools">
+  <button id="theme" aria-label="Theme"><i class="fa-regular fa-moon"></i></button>
+  <button id="menu" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+ </div>
+ <div id="drop"></div>
+</nav></div></header>
+
+<main class="wrap">
+<section id="home" style="margin-top:34px">
+ <div class="hero">
+  <i class="dots"></i>
+  <div class="htxt">
+   <div class="hi">HELLO, I'M</div>
+   <h1 class="name">YASSER <em>AYMAN</em></h1>
+   <div class="role" data-i="role"></div>
+   <p class="sub" data-i="sub"></p>
+   <div class="btns"><a href="#projects" class="btn p"><i class="fa-solid fa-arrow-left" id="ar1"></i><span data-i="b1"></span></a><a href="#contact" class="btn"><i class="fa-regular fa-paper-plane"></i><span data-i="b2"></span></a></div>
+   <div class="soc" id="soc1"></div>
+  </div>
+  <div class="pv">
+   <!-- صورتك: yasser.png (شفافة لتأثير الخروج من الإطار) أو yasser.jpg -->
+   <img id="me" src="yasser.png" alt="Yasser Ayman">
+   <div class="ph">yasser.png / yasser.jpg</div>
+   <span class="sig">Yasser Ayman</span>
+   <div class="tech" aria-hidden="true">
+    <span class="ti" style="--x:12%;--dy:64px;--mx:14%"><i class="fa-brands fa-html5" style="color:#E34F26"></i></span>
+    <span class="ti" style="--x:22%;--dy:38px;--mx:38%"><i class="fa-brands fa-css3-alt" style="color:#1572B6"></i></span>
+    <span class="ti" style="--x:32%;--dy:38px;--mx:62%"><b class="jsb">JS</b></span>
+    <span class="ti" style="--x:42%;--dy:64px;--mx:86%"><i class="fa-solid fa-bolt" style="color:#3ECF8E"></i></span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="about"><div class="about">
+ <div class="tx"><h2 data-i="n2"></h2><span class="bar"></span><p data-i="abt"></p><a href="#journey" class="btn p" data-i="more"></a></div>
+ <!-- صورة قسم عني: about.jpg بجانب الملف -->
+ <div class="aimg"><i class="dots"></i><div class="fr"><i class="fa-solid fa-laptop-code"></i><img src="about.jpg" alt="" onerror="this.remove()"></div></div>
+</div></section>
+
+<section id="skills" class="c"><h2 data-i="n3"></h2><span class="bar"></span>
+ <div class="skills">
+  <div class="sk"><i class="fa-brands fa-html5" style="color:#E34F26"></i>HTML<div class="lv" style="--p:90%"></div></div>
+  <div class="sk"><i class="fa-brands fa-css3-alt" style="color:#1572B6"></i>CSS<div class="lv" style="--p:85%"></div></div>
+  <div class="sk"><div class="js">JS</div>JavaScript<div class="lv" style="--p:75%"></div></div>
+  <div class="sk"><i class="fa-solid fa-bolt" style="color:#3ECF8E"></i>Supabase<div class="lv" style="--p:70%"></div></div>
+  <div class="sk"><i class="fa-brands fa-github" style="color:var(--text)"></i>Git &amp; GitHub<div class="lv" style="--p:75%"></div></div>
+  <div class="sk"><svg viewBox="0 0 38 57" width="26"><path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" fill="#1ABCFE"/><path d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z" fill="#0ACF83"/><path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z" fill="#FF7262"/><path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" fill="#F24E1E"/><path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" fill="#A259FF"/></svg>Figma<div class="lv" style="--p:70%"></div></div>
+ </div>
+</section>
+
+<section id="projects" class="c"><h2 data-i="n4"></h2><span class="bar"></span>
+ <div class="pj" id="pj"></div>
+ <div class="more"><button class="btn" id="all" data-i="all"></button></div>
+</section>
+
+<section id="journey"><div class="jr">
+ <div><h2 data-i="n5"></h2><span class="bar"></span><p data-i="jsub"></p><a href="#journey" class="btn" data-i="jbtn"></a></div>
+ <div class="tl" id="tl"></div>
+</div></section>
+
+<!-- صفحة تفاصيل المشروع -->
+<section id="pd" class="pd" hidden></section>
+</main>
+
+<footer id="contact"><div class="wrap"><div class="ft">
+ <div><h3 data-i="n6"></h3><p style="color:var(--muted);font-size:.85rem" data-i="csub"></p>
+  <a class="em" href="mailto:yasser.ayman.dev@gmail.com"><i class="fa-regular fa-envelope"></i>yasser.ayman.dev@gmail.com</a>
+  <div class="s" id="soc2"></div></div>
+ <div style="text-align:center"><b data-i="ql" style="font-size:.95rem"></b><div class="ql" id="ql"></div></div>
+ <div class="lg"><a href="#home" class="logo" id="flogo"><b>YA.</b></a><small>YASSER AYMAN</small><small data-i="rights"></small></div>
+</div></div></footer>
+<button id="top" aria-label="Top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="projects-extra.js"></script>
+<script>
+/* ===== عدّل الروابط هنا ===== */
+const SOCIAL=[["fa-linkedin-in","https://www.linkedin.com/in/ياسر-ايمن-a594b644a?utm_source=share_via&utm_content=profile&utm_medium=member_android "],["fa-whatsapp","https://wa.me/+201090659300"],["fa-instagram"," https://www.instagram.com/x_y_ayman_x?evlk=MWExM2Fmd2tjeWQ4bA=="],["fa-facebook-f"," https://www.facebook.com/yasser.ayman.8?mibextid=ZbWKwL"]];
+/* روابط المشاريع (فاضي = الزرار مش هيظهر) */
+const PL=[{live:"",code:""},{live:"",code:""},{live:"",code:""},{live:"",code:""}];
+const T={
+ar:{nav:["الرئيسية","عني","المهارات","المشاريع","رحلتي","تواصل معي"],n2:"عني",n3:"المهارات",n4:"المشاريع",n5:"رحلتي",n6:"تواصل معي",
+role:"مطور ويب وصاحب مشاريع تقنية",sub:"أحول الأفكار إلى تجارب رقمية احترافية. أحب البرمجة، التصميم، وحل المشاكل المعقدة. وأعمل على بناء مشاريع تخدم الناس وتضيف قيمة.",
+b1:"استعرض مشاريعي",b2:"تواصل معي",more:"اقرأ المزيد عني",
+abt:"أنا ياسر أيمن، مطور ويب ومهتم بالتقنية منذ سنوات. أستمتع بتعلم التقنيات الجديدة وبناء مشاريع حقيقية يكون لها تأثير إيجابي. أؤمن أن البرمجة ليست مجرد كود، بل وسيلة لحل مشاكل وتسهيل حياة الناس.",
+all:"عرض جميع المشاريع",view:"عرض المشروع",back:"العودة للمشاريع",feat:"المميزات",tech:"التقنيات المستخدمة",live:"زيارة المشروع",code:"الكود المصدري",
+P:[
+["YASSER SMART HOME","تطبيق للتحكم في الأجهزة المنزلية باستخدام Android و ESP32.","fa-house-signal","تطبيق أندرويد يتيح لك التحكم في أجهزة منزلك عن بعد من خلال لوحة ESP32 متصلة بالإنترنت، بواجهة بسيطة وسريعة الاستجابة.",["التحكم في الأجهزة بضغطة زر","اتصال لحظي مع ESP32","واجهة بسيطة وسهلة الاستخدام","إمكانية إضافة أجهزة جديدة"],["Android","ESP32","Wi-Fi","C++"]],
+["Zatona Library","مكتبة إلكترونية لقراءة الكتب وإدارة الناشرين والقراء.","fa-book-open","مكتبة إلكترونية تتيح للقراء تصفح الكتب وقراءتها أونلاين، وللناشرين رفع كتبهم وإدارتها من لوحة تحكم خاصة.",["تصفح وقراءة الكتب أونلاين","لوحة تحكم للناشرين","حسابات للقراء","بحث وتصنيف الكتب"],["HTML","CSS","JavaScript","Supabase"]],
+["سوقنا","منصة لبيع وشراء المنتجات بسهولة وبدون عمولات.","fa-store","منصة تجمع البائعين والمشترين في مكان واحد، لعرض المنتجات والتواصل المباشر بدون أي عمولات.",["إضافة المنتجات بسهولة","تواصل مباشر بين البائع والمشتري","بدون عمولات","تصميم متجاوب مع كل الشاشات"],["HTML","CSS","JavaScript","Supabase"]],
+["نظام إدارة المبيعات","نظام لإدارة المبيعات والفواتير والعملاء.","fa-chart-line","نظام متكامل لتسجيل المبيعات وإصدار الفواتير ومتابعة العملاء والتقارير في مكان واحد.",["إدارة المبيعات والفواتير","قاعدة بيانات للعملاء","تقارير وإحصائيات","واجهة سهلة للاستخدام اليومي"],["HTML","CSS","JavaScript","Supabase"]]],
+jsub:"رحلة مستمرة من التعلم والتجربة. كل يوم خطوة جديدة نحو الأفضل.",jbtn:"اقرأ رحلتي كاملة",
+J:[["البداية","2024","بداية تعلم البرمجة من الصغر بشغف كبير.","fa-pen-ruler"],["بناء المشاريع","2024","عملت على مشاريع حقيقية لحل مشاكل واقعية.","fa-diagram-project"],["التعلم والتطوير","2025 - 2026","تعلمت التقنيات الأساسية وبنيت عدة مشاريع صغيرة.","fa-graduation-cap"],["المستقبل","2027+","أعمل على مشاريع أكبر وأهداف تتخطى الحدود.","fa-flag"]],
+csub:"متاح للعمل والمشاريع الجديدة.",ql:"روابط سريعة",rights:"© 2026 جميع الحقوق محفوظة",lang:"English"},
+en:{nav:["Home","About","Skills","Projects","Journey","Contact"],n2:"About",n3:"Skills",n4:"Projects",n5:"Journey",n6:"Contact me",
+role:"Web developer & tech project owner",sub:"I turn ideas into professional digital experiences. I love coding, design and solving complex problems, and I build projects that serve people and add value.",
+b1:"View my projects",b2:"Contact me",more:"Read more about me",
+abt:"I'm Yasser Ayman, a web developer passionate about tech for years. I enjoy learning new technologies and building real projects with a positive impact. I believe code is more than code: it's a way to solve problems and make life easier.",
+all:"View all projects",view:"View project",back:"Back to projects",feat:"Features",tech:"Tech stack",live:"Visit project",code:"Source code",
+P:[
+["YASSER SMART HOME","An app to control home devices using Android and ESP32.","fa-house-signal","An Android app that lets you control your home devices remotely through an internet-connected ESP32 board, with a simple and responsive interface.",["Control devices with one tap","Real-time link with ESP32","Simple, easy-to-use interface","Add new devices easily"],["Android","ESP32","Wi-Fi","C++"]],
+["Zatona Library","An online library for reading books and managing publishers and readers.","fa-book-open","An online library where readers browse and read books, and publishers upload and manage their books from a dedicated dashboard.",["Browse and read books online","Publisher dashboard","Reader accounts","Book search and categories"],["HTML","CSS","JavaScript","Supabase"]],
+["Souqna","A marketplace to buy and sell products easily with no commissions.","fa-store","A platform that brings sellers and buyers together to list products and talk directly, with no commissions.",["List products easily","Direct seller-buyer contact","No commissions","Responsive on every screen"],["HTML","CSS","JavaScript","Supabase"]],
+["Sales Management System","A system to manage sales, invoices and customers.","fa-chart-line","An all-in-one system to record sales, issue invoices, and track customers and reports in one place.",["Sales and invoice management","Customer database","Reports and statistics","Easy daily-use interface"],["HTML","CSS","JavaScript","Supabase"]]],
+jsub:"A continuous journey of learning and experimenting. Every day is a new step forward.",jbtn:"Read my full journey",
+J:[["The start","2024","Started learning programming young, with great passion.","fa-pen-ruler"],["Building projects","2024","Worked on real projects to solve real problems.","fa-diagram-project"],["Learning & growth","2025 - 2026","Learned the fundamentals and built several small projects.","fa-graduation-cap"],["The future","2027+","Working on bigger projects and goals beyond limits.","fa-flag"]],
+csub:"Available for work and new projects.",ql:"Quick links",rights:"© 2026 All rights reserved",lang:"العربية"}};
+const IDS=["home","about","skills","projects","journey","contact"],$=s=>document.querySelector(s),R=document.documentElement;
+const ICONS=["fa-house","fa-user","fa-code","fa-folder-open","fa-route","fa-envelope"];
+const ind=document.createElement('span');ind.className='ind';
+let lang=localStorage.getItem('lang')||'ar',theme=localStorage.getItem('theme')||'light',shown=false,curP=null;
+function render(){
+ const t=T[lang],ar=lang==='ar';R.lang=lang;R.dir=ar?'rtl':'ltr';
+ document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t[e.dataset.i]);
+ $('#ar1').className='fa-solid fa-arrow-'+(ar?'left':'right');
+ $('#links').innerHTML=IDS.map((id,i)=>`<li><a href="#${id}">${t.nav[i]}</a></li>`).join('');
+ $('#links').appendChild(ind);
+ $('#drop').innerHTML=IDS.map((id,i)=>`<a class="m" href="#${id}" style="--d:${i}"><i class="fa-solid ${ICONS[i]}"></i><span>${t.nav[i]}</span></a>`).join('')+`<button id="lang" style="--d:${IDS.length}"><i class="fa-solid fa-language"></i><span>${t.lang}</span></button>`;
+ $('#lang').onclick=()=>{lang=ar?'en':'ar';localStorage.setItem('lang',lang);render()};
+ $('#ql').innerHTML=IDS.map((id,i)=>`<a href="#${id}">${t.nav[i]}</a>`).join('');
+ $('#pj').innerHTML=t.P.map((p,i)=>`<a class="pc ${i>2?'x':''}" href="#project-${i+1}"><div class="bg"><i class="fa-solid ${p[2]}"></i></div><img src="project${i+1}.jpg" alt="${p[0]}" onerror="this.remove()"><div class="b"><h3>${p[0]}</h3><p>${p[1]}</p><span class="go"><i class="fa-solid fa-arrow-${ar?'left':'right'}"></i> ${t.view}</span></div></a>`).join('');
+ $('#tl').innerHTML=t.J.map(j=>`<div class="st"><div class="dot"><i class="fa-solid ${j[3]}"></i></div><b>${j[0]}</b><small>${j[1]}</small><p>${j[2]}</p></div>`).join('');
+ const s=SOCIAL.map(x=>`<a href="${x[1]}" target="_blank" rel="noopener"><i class="fa-brands ${x[0]}"></i></a>`).join('');
+ $('#soc1').innerHTML=s;$('#soc2').innerHTML=s;
+ $('#projects').classList.toggle('show',shown);
+ setMenu(false);
+ if(curP!==null)renderProject(curP);
+ setActive();snap();
+}
+function renderProject(i){
+ curP=i;const t=T[lang],p=t.P[i],l=PL[i]||{};
+ $('#pd').innerHTML=`<a href="#projects" class="back"><i class="fa-solid fa-arrow-${lang==='ar'?'right':'left'}"></i>${t.back}</a>
+<h2>${p[0]}</h2><span class="bar"></span>
+<div class="cover"><i class="fa-solid ${p[2]}"></i><img src="project${i+1}.jpg" alt="${p[0]}" onerror="this.remove()"></div>
+<div class="cols"><div><p class="d">${p[3]}</p><div class="acts">${l.live?`<a class="btn p" href="${l.live}" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i>${t.live}</a>`:''}${l.code?`<a class="btn" href="${l.code}" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>${t.code}</a>`:''}</div></div>
+<div><h3>${t.feat}</h3><ul>${p[4].map(f=>`<li><i class="fa-solid fa-circle"></i>${f}</li>`).join('')}</ul>
+<h3 style="margin-top:22px">${t.tech}</h3><div class="chips">${p[5].map(c=>`<span class="chip">${c}</span>`).join('')}</div></div></div>`;
+}
+/* التنقل بين الرئيسية وصفحة المشروع */
+function route(){
+ const m=location.hash.match(/^#project-(\d+)$/),was=curP!==null;
+ const ok=m&&T[lang].P[m[1]-1];
+ document.querySelectorAll('main>section:not(#pd)').forEach(s=>s.hidden=!!ok);
+ $('#pd').hidden=!ok;
+ if(ok){renderProject(m[1]-1);scrollTo(0,0)}
+ else{curP=null;if(was&&location.hash){const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}}
+ setActive();
+}
+addEventListener('hashchange',route);
+$('#all').onclick=()=>{shown=!shown;$('#projects').classList.toggle('show',shown)};
+function setTheme(){R.dataset.theme=theme;$('#theme i').className='fa-'+(theme==='dark'?'solid fa-sun':'regular fa-moon')}
+$('#theme').onclick=e=>{
+ theme=theme==='dark'?'light':'dark';localStorage.setItem('theme',theme);
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){setTheme();return}
+ if(!document.startViewTransition){R.classList.add('tx');setTheme();setTimeout(()=>R.classList.remove('tx'),800);return}
+ const b=e.currentTarget.getBoundingClientRect(),x=b.left+b.width/2,y=b.top+b.height/2,
+  rad=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
+ R.classList.add('vt');
+ const tr=document.startViewTransition(setTheme);
+ tr.ready.then(()=>R.animate({clipPath:[`circle(0px at ${x}px ${y}px)`,`circle(${rad}px at ${x}px ${y}px)`]},{duration:800,easing:'cubic-bezier(.65,0,.35,1)',pseudoElement:'::view-transition-new(root)'})).catch(()=>{});
+ tr.finished.finally(()=>R.classList.remove('vt'));
+};
+/* المنيو: ثلاث شرط <-> X */
+function setMenu(o){$('#drop').classList.toggle('open',o);$('#menu i').className='fa-solid '+(o?'fa-xmark':'fa-bars')}
+$('#menu').onclick=e=>{e.stopPropagation();setMenu(!$('#drop').classList.contains('open'))};
+document.addEventListener('click',()=>setMenu(false));
+function setActive(){
+ $('#top').classList.toggle('on',scrollY>500);
+ $('header').classList.toggle('scrolled',scrollY>30);
+ let c='home';
+ if(!$('#pd').hidden)c='projects';
+ else IDS.forEach(id=>{if($('#'+id).getBoundingClientRect().top<200)c=id});
+ if(lock)c=lock.hash.slice(1);
+ document.querySelectorAll('.links a,#drop a.m').forEach(a=>a.classList.toggle('on',a.hash==='#'+c));
+ moveInd()}
+addEventListener('scroll',setActive,{passive:true});
+$('#top').onclick=()=>scrollTo({top:0});
+/* الصورة: png ثم jpg ثم placeholder */
+const me=$('#me');
+me.onerror=()=>{if(!me.dataset.t){me.dataset.t=1;me.src='yasser.jpg'}else{me.style.display='none';$('.ph').style.display='flex'}};
+me.onload=()=>{if(/\.jpe?g$/.test(me.src))me.classList.add('flat')};
+/* الشعار في الفوتر */
+const fl=new Image();fl.src='logo.png';fl.onload=()=>{$('#flogo').innerHTML='<img src="logo.png" alt="YA">'};
+/* مؤشر الرابط النشط (الشاشة العريضة) */
+let hov=null,lock=null,lt;
+function moveInd(el){
+ const l=$('#links');
+ if(!l||!l.offsetParent)return;
+ el=el||lock||hov||l.querySelector('a.on');
+ if(!el){ind.style.opacity=0;return}
+ ind.style.opacity=1;ind.style.width=el.offsetWidth+'px';ind.style.transform=`translateX(${el.offsetLeft}px)`;
+}
+function snap(){ind.style.transition='none';moveInd();void ind.offsetWidth;ind.style.transition=''}
+$('#links').addEventListener('mouseover',e=>{if(!matchMedia('(hover:hover)').matches)return;const a=e.target.closest('a');if(a){hov=a;moveInd()}});
+$('#links').addEventListener('mouseleave',()=>{hov=null;moveInd()});
+$('#links').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;hov=null;lock=a;setActive();clearTimeout(lt);lt=setTimeout(()=>{lock=null;setActive()},900)});
+addEventListener('resize',snap);addEventListener('load',snap);
+if(document.fonts)document.fonts.ready.then(snap);
+setTheme();render();route();
+</script>
+</body>
+</html>
